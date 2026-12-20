@@ -1,5 +1,10 @@
+# One checkout is used from Windows and Linux: text stays LF in the working tree on both.
+* text=auto eol=lf
 *.txt text eol=lf
 *.json text eol=lf
+*.jsonl text eol=lf
 *.yml text eol=lf
 *.md text eol=lf
+*.svg text eol=lf
 LICENSE text eol=lf
+LICENSE-* text eol=lf
