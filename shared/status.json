@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798296984,
+  "checked_at": 1798305474,
   "format": 1,
   "markets": {
     "CAMWOW EU4 Realm 3 PvE-Alliance": {
@@ -30,25 +30,24 @@
       "registered": 62,
       "reliable": true,
       "statuses": {
-        "pending": 3,
         "trusted": 53,
-        "unconfirmed": 6
+        "unconfirmed": 9
       },
       "uploaders": 1
     },
     "EU Normal-Horde": {
       "file": "EU-Normal-Horde.txt",
       "latest_published": null,
-      "latest_scan": 1798296886,
+      "latest_scan": 1798305055,
       "product": "wowf",
       "published": 0,
       "published_at": null,
-      "reason": "no scan is published yet; 1 wait for another player's scan to confirm them",
+      "reason": "no scan is published yet; 2 wait for another player's scan to confirm them",
       "recent": 0,
-      "registered": 12,
+      "registered": 13,
       "reliable": false,
       "statuses": {
-        "pending": 1,
+        "pending": 2,
         "unconfirmed": 11
       },
       "uploaders": 0
@@ -109,13 +108,13 @@
       "product": "wowf",
       "published": 0,
       "published_at": null,
-      "reason": "no scan is published yet; 5 wait for another player's scan to confirm them",
+      "reason": "no scan is published yet; 4 wait for another player's scan to confirm them",
       "recent": 0,
       "registered": 15,
       "reliable": false,
       "statuses": {
-        "pending": 5,
-        "unconfirmed": 10
+        "pending": 4,
+        "unconfirmed": 11
       },
       "uploaders": 0
     },
