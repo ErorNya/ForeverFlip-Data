@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798445656,
+  "checked_at": 1798445731,
   "format": 1,
   "markets": {
     "CAMWOW EU4 Realm 3 PvE-Alliance": {
@@ -42,12 +42,12 @@
       "product": "wowf",
       "published": 0,
       "published_at": null,
-      "reason": "no scan is published yet; 3 wait for another player's scan to confirm them",
+      "reason": "no scan is published yet; 5 wait for another player's scan to confirm them",
       "recent": 0,
-      "registered": 17,
+      "registered": 19,
       "reliable": false,
       "statuses": {
-        "pending": 3,
+        "pending": 5,
         "unconfirmed": 14
       },
       "uploaders": 0
