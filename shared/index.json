@@ -9,6 +9,11 @@
     "latest": 1798480678,
     "scans": 12
   },
+  "EU Normal-Horde": {
+    "file": "EU-Normal-Horde.txt",
+    "latest": 1798480807,
+    "scans": 4
+  },
   "US Normal-Horde": {
     "file": "US-Normal-Horde.txt",
     "latest": 1798422566,
