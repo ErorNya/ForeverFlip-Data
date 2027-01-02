@@ -2,7 +2,8 @@
 name: Aggregate scans
 
 # Checks and archives the scans players upload with the Forever Flip Sync helper (issues "Scan upload:"),
-# confirms them against each other and refreshes the shared summaries. The issue text is only read
+# confirms them against each other and refreshes the shared summaries. Farm data (issues "Farm upload:")
+# goes into the shared farm files the same way. The issue text is only read
 # by the Python script through the API, never put into a shell command.
 on:
   issues:
@@ -21,7 +22,9 @@ concurrency:
 
 jobs:
   aggregate:
-    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'Scan upload:')
+    if: >-
+      github.event_name != 'issues' || startsWith(github.event.issue.title, 'Scan upload:')
+      || startsWith(github.event.issue.title, 'Farm upload:')
     runs-on: ubuntu-latest
     steps:
       # main, not the commit the issue event names: a run queued behind another one must start from
